@@ -1,15 +1,15 @@
 {
-  "version": "0.5.9",
-  "date": "2026-11-26",
-  "notes": "YLLW 0.5.9\n- Fixed: pages could run off the right edge of every phone. A width set in the Style panel (on the demo's intro text, heading or buttons, for example) carried over to phone panes and pushed the page wider than the screen. Widths you set, in any unit, now stay inside their parent, including edits you already have.\n- The demo site's columns can no longer be stretched by one wide item, so it wraps and fits from 320px phones up.\n- The demo no longer logs \"ready at 0px\" while a pane is still opening.\n- The iPhone SE no longer shows a stray home-bar line.",
+  "version": "0.5.10",
+  "date": "2026-12-01",
+  "notes": "YLLW 0.5.10\n- Fixed: \"Sign in with Google\" did nothing. Pages in your panes can now open sign-in popups (Google, GitHub and others), and the popup reports back to the page once you sign in.\n- Panes now send the same user agent as Chrome, so sites like Google no longer turn YLLW away as an embedded app.\n- Links that open in a new tab still load in the same pane.",
   "setup": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.9.exe",
-    "sha512": "HIZL6+gUuYytiAdTYittSwu3YubT2IhrpR/zFWoHX52NiSTpcayhL2c9Ld+UWKZMvA7TTA7A8lyTZ8TGVzPFuw==",
-    "size": 82235837
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.10.exe",
+    "sha512": "rp+cuXGmVECRxUxx0/FRzdwbEeIGOSdNsEgPPRt1braofFkm/nCDEcQ66t9FNsXufEl+pE8/ZhhgFZhVx5xfpA==",
+    "size": 82225596
   },
   "portable": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.9.exe",
-    "sha512": "spENrgI9Im8Ps3iQu7yhN1EvjT+mImU00WJbly5q3DXAAmLdG3JcPUgqWhhhX3IEmWc3IqZ4ZzJQsoayZCh57g==",
-    "size": 75575249
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.10.exe",
+    "sha512": "FMc+XE+uX8JLLXbAzk0PdPUJI1ai7TDWTdZC8D/FMg3KLYJKaToLLPki1qIUkSnDa2dUbVWFyn56FzwPUjWq3w==",
+    "size": 75562987
   }
 }
