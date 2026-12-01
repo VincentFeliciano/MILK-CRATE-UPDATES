@@ -1,15 +1,15 @@
 {
-  "version": "0.5.10",
+  "version": "0.5.11",
   "date": "2026-12-01",
-  "notes": "YLLW 0.5.10\n- Fixed: \"Sign in with Google\" did nothing. Pages in your panes can now open sign-in popups (Google, GitHub and others), and the popup reports back to the page once you sign in.\n- Panes now send the same user agent as Chrome, so sites like Google no longer turn YLLW away as an embedded app.\n- Links that open in a new tab still load in the same pane.",
+  "notes": "YLLW 0.5.11\n- Fixed: the Add device button could be cut off or hidden behind the right-hand panel, for example with Desktops side by side. Fit now leaves room for it, and when your devices are wider than the screen it becomes a small round + button pinned to the visible edge, so it's always there to click.",
   "setup": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.10.exe",
-    "sha512": "rp+cuXGmVECRxUxx0/FRzdwbEeIGOSdNsEgPPRt1braofFkm/nCDEcQ66t9FNsXufEl+pE8/ZhhgFZhVx5xfpA==",
-    "size": 82225596
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.11.exe",
+    "sha512": "r1b18v531n6KtVbLfM98bMjAA670ZHHJsm5tkDPNV34NOIZyPqF5xqbCv8AoXV5uc+YcZDZ5ASHkWGXscz3QOQ==",
+    "size": 82236514
   },
   "portable": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.10.exe",
-    "sha512": "FMc+XE+uX8JLLXbAzk0PdPUJI1ai7TDWTdZC8D/FMg3KLYJKaToLLPki1qIUkSnDa2dUbVWFyn56FzwPUjWq3w==",
-    "size": 75562987
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.11.exe",
+    "sha512": "L93FIislGKkRVoMVuJ1j9CIopQUILIJuAPdZ4H3hdHVbcVYKYliIPzYi20ABXw9uUVuEEp39T7juXs0/4XpY7w==",
+    "size": 75563450
   }
 }
