@@ -1,15 +1,15 @@
 {
-  "version": "0.5.12",
+  "version": "0.5.13",
   "date": "2026-12-03",
-  "notes": "YLLW 0.5.12\n- Sites that aren't secure: when a site's certificate can't be trusted, like a test server with a self-signed one, the pane now shows a warning page in place of a blank screen. Press Open anyway to load it. That site and port stay allowed until you quit YLLW, and nothing else is let through.\n- The address bar shows a red Not secure badge while you're on an allowed site. Plain http sites show a grey one, and local http dev servers show neither.\n- The tour has a new step for this.",
+  "notes": "YLLW 0.5.13\n- New One screen layout, right after Side by side in the layouts toolbar. One page fills all the space beside your panels at 100%, while the Style column and the bottom panel, Code editor included, stay open. Open, close or resize a panel and the page resizes to fill what's left. Side by side brings every device back.\n- The tour's layout step covers it.",
   "setup": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.12.exe",
-    "sha512": "9uwVMRHwodzABT/DijnxCHfgzBehgd0vC6i/PPGE/DykhVLdQs2yNHwessDyd4lWitr+J/1ry+qjyKfdpfKOzw==",
-    "size": 82249870
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.13.exe",
+    "sha512": "B3GJp+d93SrZkcjLLzfNva37WHoubkJzWgUNsLQboMJPPmbuwxdQlzEXhkCJjkh7oHl4SYISgXOWOqGhCGQOPA==",
+    "size": 82261968
   },
   "portable": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.12.exe",
-    "sha512": "eIvAN6xW9eaoPk5vjGG7A8RHL5WeDK+mOtCny6hcAyTB3DlucLlh7hK8kZS63uXV3urhD/kl1btuB0qyuAdwQg==",
-    "size": 75565889
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.13.exe",
+    "sha512": "avSgpfxFgqEVRkSY6OVi8EMkMWj+KLfSztyRpsk03orLmB3u/36sIldGQpx/5Loqt9JWKqajghXMUha6yf4BXA==",
+    "size": 75565286
   }
 }
