@@ -1,15 +1,15 @@
 {
-  "version": "0.5.13",
+  "version": "0.5.14",
   "date": "2026-12-03",
-  "notes": "YLLW 0.5.13\n- New One screen layout, right after Side by side in the layouts toolbar. One page fills all the space beside your panels at 100%, while the Style column and the bottom panel, Code editor included, stay open. Open, close or resize a panel and the page resizes to fill what's left. Side by side brings every device back.\n- The tour's layout step covers it.",
+  "notes": "YLLW 0.5.14\n- Only the devices on screen run. In One screen, Browser mode and One at a time, the devices you can't see pause on a blank page, so their scripts stop and the console only shows the screen you're looking at. Switch back to Side by side, Grid or Free and they load the page you're on.\n- Firefox and WebKit panes keep running out of view, but their console messages stay hidden until they're shown again.\n- The tour's layout step explains this.",
   "setup": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.13.exe",
-    "sha512": "B3GJp+d93SrZkcjLLzfNva37WHoubkJzWgUNsLQboMJPPmbuwxdQlzEXhkCJjkh7oHl4SYISgXOWOqGhCGQOPA==",
-    "size": 82261968
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-setup-0.5.14.exe",
+    "sha512": "pSEQgqYNnObzdCkUHl8vWhFNi32YDwaPtdMLNHBjOPv/u0iPA9iykz7/YU7j3arJXBsA/J+cPvOPQpS30nbLUQ==",
+    "size": 82229149
   },
   "portable": {
-    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.13.exe",
-    "sha512": "avSgpfxFgqEVRkSY6OVi8EMkMWj+KLfSztyRpsk03orLmB3u/36sIldGQpx/5Loqt9JWKqajghXMUha6yf4BXA==",
-    "size": 75565286
+    "url": "https://raw.githubusercontent.com/VincentFeliciano/milk-crate-updates/main/yllw-portable-0.5.14.exe",
+    "sha512": "nhHTnBdssmBV3/xJXAoMQZMo4f3glJQUDeATaYGywnCgHba9Gw2VaKYQG+Jzk1SrjHMkBGuuB51/I0pgqa+uyw==",
+    "size": 75567352
   }
 }
